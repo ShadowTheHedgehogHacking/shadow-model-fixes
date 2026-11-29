@@ -21,3 +21,14 @@ GameCube:
 9. Right click the FST format game and pick `Convert File...`
 10. The Convert window will appear, click "Convert..." and name it `MyModdedIso.iso`
 12. Move/Save the ISO to the Path Dolphin detects your games. Use this when playing the game or the extracted game folder. 
+
+Xbox:
+
+1. Use [extract-xiso](https://github.com/XboxDev/extract-xiso) to extract your ISO
+2. Copy over the Xbox game folder contents to that directory, overwriting the files
+3. Use extract-xiso with -c (your new folder) to create the new ISO: `extract-xiso.exe -c myxboxgamefolder`
+4. Play on xemu or your console with the new ISO
+
+ShadowRecomp (FoxWorkshop PC version):
+
+1. Don't use this repo, instead use this mod which has all the relevant fixes: https://github.com/ShadowTheHedgehogHacking/ShadowRecompModelFixes
